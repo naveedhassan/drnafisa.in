@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preview - New Profile Picture</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .preview-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .preview-header {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding: 1rem;
+            background: linear-gradient(135deg, #4A3B8C 0%, #3A2B6C 100%);
+            color: white;
+            border-radius: 8px;
+        }
+        .comparison {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .preview-section {
+            border: 3px solid #3DB39E;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .section-label {
+            background: #3DB39E;
+            color: white;
+            padding: 0.75rem;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        .image-container {
+            padding: 2rem;
+            text-align: center;
+            background: linear-gradient(135deg, #3DB39E 0%, #2D9E8E 100%);
+        }
+        .profile-image {
+            max-width: 400px;
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        .hero-preview {
+            background: linear-gradient(135deg, #3DB39E 0%, #2D9E8E 100%);
+            padding: 3rem 2rem;
+            color: white;
+        }
+        .hero-content {
+            max-width: 600px;
+        }
+        .note {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 2rem;
+        }
+        .buttons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+            justify-content: center;
+        }
+        .btn {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-primary {
+            background: #4A3B8C;
+            color: white;
+        }
+        .btn-secondary {
+            background: #6c757d;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="preview-container">
+        <div class="preview-header">
+            <h1>📸 Profile Picture Preview</h1>
+            <p>Review the new image before uploading to the live website</p>
+        </div>
+
+        <div class="comparison">
+            <div class="preview-section">
+                <div class="section-label">✨ NEW Profile Picture</div>
+                <div class="image-container">
+                    <img src="images/dr-nafisa.jpg" alt="Dr. Nafisa Hassan - New Photo" class="profile-image">
+                </div>
+            </div>
+        </div>
+
+        <div class="comparison">
+            <div class="preview-section">
+                <div class="section-label">🌐 How it will appear on the website (Hero Section)</div>
+                <div class="hero-preview">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center;">
+                        <div class="hero-content">
+                            <h1 style="font-size: 2rem; margin-bottom: 0.5rem;">Nafisa Wellness Clinic</h1>
+                            <p style="font-size: 1.1rem; margin-bottom: 1rem;">Trusted Care for Every Woman</p>
+                            <h2 style="font-size: 1.75rem; margin-bottom: 0.5rem;">Dr. Nafisa Hassan</h2>
+                            <p style="margin-bottom: 1rem;">MD, Obstetrics & Gynaecology</p>
+                            <p style="line-height: 1.8;">
+                                Providing compassionate, expert gynecological care with over 20 years of clinical experience in Ranchi, Jharkhand. <strong>Highly specialized in Normal Deliveries</strong> with thousands of successful natural births.
+                            </p>
+                        </div>
+                        <div style="text-align: center;">
+                            <img src="images/dr-nafisa.jpg" alt="Dr. Nafisa Hassan" style="max-width: 100%; border-radius: 15px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="note">
+            <strong>📝 Note:</strong> This is a preview of how the new profile picture will appear on your website. The image shows Dr. Nafisa Hassan in professional medical attire with a stethoscope, which perfectly represents her expertise and professionalism.
+        </div>
+
+        <div class="note" style="background: #d1ecf1; border-color: #0c5460;">
+            <strong>ℹ️ Image Details:</strong>
+            <ul style="margin: 0.5rem 0 0 1.5rem;">
+                <li>Professional medical portrait</li>
+                <li>Clear, high-quality image</li>
+                <li>Professional white coat with stethoscope</li>
+                <li>Appropriate for medical website</li>
+                <li>Good lighting and composition</li>
+            </ul>
+        </div>
+
+        <div class="buttons">
+            <a href="index.html" class="btn btn-secondary">View Full Website Preview</a>
+        </div>
+
+        <div style="text-align: center; margin-top: 2rem; padding: 1rem; background: #e7f3ff; border-radius: 8px;">
+            <p style="margin: 0; font-weight: bold; color: #004085;">
+                ✅ If you're happy with this image, I'll upload it to the live website at drnafisa.in
+            </p>
+        </div>
+    </div>
+</body>
+</html>
